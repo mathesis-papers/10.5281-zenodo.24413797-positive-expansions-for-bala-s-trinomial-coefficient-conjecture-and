@@ -21,9 +21,9 @@
   "sha256": {
     "CHANGELOG.md": "555f930e32c3dc07ac5678e6fa4a8e505225e8f0eab0b207a8ff3c22fea10481",
     "CITATION.cff": "a6ebf59d8d6cae4d2fce68ee78a9d8c6997c73ceeb2567ad148100de314a5cf3",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "5cdd7d0caa30be291aff0c846816093bb71cc89e268aaf9fe08dc8d280220393",
+    "README.md": "87ee1059222e6418fb1c4ca425dc2f5a08a7ef4a1822b7c7c3a21d12028711a5",
     "formalization/nodes.json": "9c83a35d3dbd652a358efd8491dcc02bc6a588f0e4d1730e8c9f13a1b496bf84",
     "manuscript/bala-coefficient-identity/README.md": "8dafa2eca82452664b7f10dd3e4a10062a58165ca15e6b3df4defb3fa7a08e46",
     "manuscript/bala-coefficient-identity/metadata.json": "67e6f85822da38feb804cc5d84c78199fb3a9397e5d6651b8b4bf73b6694d893",
@@ -36,5 +36,5 @@
     "paper.pdf": "4592e160ac2f9e0718fc30f09b89731c58b99f771212f90a9adac632da4b4434",
     "source.archive": "0e0fd1b177741cb10d1d872afed14f28a0c5c43ba3f5a72de9296686b0cc5ea0"
   },
-  "snapshot_identity": "95cf2b8dddecc3667c042a5394ba7f6841a18c8114f3988cd7b335fd1072e785"
+  "snapshot_identity": "51fafb4749a075c1a3b7e77a7f693959deb0d5eadc97745692fa86ab84f04e6d"
 }
